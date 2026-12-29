@@ -28,6 +28,11 @@
     "homepage": "https://bdpaygate.github.io",
     "authors": [
         {
+            "name": "ByteMinus",
+            "homepage": "https://byteminus.com/",
+            "role": "Organization"
+        },
+        {
             "name": "Mr Hawk",
             "role": "Maintainer"
         }

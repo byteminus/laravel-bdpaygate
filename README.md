@@ -194,6 +194,10 @@ composer format     # Pint
 CONFORMANCE=bkash,nagad vendor/bin/pest tests/Feature/ConformanceTest.php
 ```
 
+## Who makes it
+
+Built and maintained by [ByteMinus](https://byteminus.com/).
+
 ## License
 
 MIT
